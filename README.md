@@ -1,6 +1,6 @@
 # Reliable UDP Gateway
 
-A focused C++20 implementation of a reliable UDP transport with sequence tracking, gap detection, and retransmission support. Intended as a compact, low-latency building block for market data or telemetry pipelines.
+A C++20 implementation of a reliable UDP transport with sequence tracking, gap detection, and retransmission support. Intended as a compact, low-latency building block for market data or telemetry pipelines.
 
 ## Capabilities
 
@@ -64,6 +64,4 @@ test_suite.cpp
 benchmark.cpp
 ```
 
-## Notes
 
-This is a portfolio project intended to demonstrate low-latency systems work. It is not a drop-in replacement for a production transport.
